@@ -9,6 +9,10 @@ Workspace combining Karabiner-Elements rule configs and a Next.js SVG visualizer
 | `karabiner/` | [suenot/karabiner](https://github.com/suenot/karabiner) | Karabiner-Elements `complex_modifications` rule JSONs |
 | `karabiner-visualizer/` | [suenot/karabiner-visualizer](https://github.com/suenot/karabiner-visualizer) | Next.js frontend that renders those rules as interactive SVG keyboards |
 
+## Versions
+
+The workspace has its own version (`VERSION`) and [CHANGELOG](CHANGELOG.md). Each release pins tagged versions of both submodules.
+
 ## Clone
 
 ```bash
